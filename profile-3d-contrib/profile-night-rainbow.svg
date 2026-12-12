@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-labelledby="title description">
+  <title id="title">3D contribution graph</title>
+  <desc id="description">Placeholder preview. The profile 3D workflow replaces this with your contribution graph.</desc>
+  <defs>
+    <linearGradient id="night" x2="0" y2="1"><stop stop-color="#141629"/><stop offset="1" stop-color="#252043"/></linearGradient>
+    <linearGradient id="rainbow"><stop stop-color="#ff5b8a"/><stop offset=".25" stop-color="#ffb84d"/><stop offset=".5" stop-color="#a7e36d"/><stop offset=".75" stop-color="#55d6d2"/><stop offset="1" stop-color="#b78cff"/></linearGradient>
+  </defs>
+  <rect width="1000" height="260" rx="20" fill="url(#night)"/>
+  <text x="500" y="46" text-anchor="middle" fill="#eeeaff" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="600">3D CONTRIBUTIONS</text>
+  <g transform="translate(173 82)" stroke="#19172b" stroke-width="1">
+    <path d="M0 120 320 30 650 120 330 210Z" fill="#2a2546"/>
+    <g fill="url(#rainbow)" opacity=".92">
+      <path d="m30 113 20-7v-26l-20 7zm28-10 20-7V60l-20 7zm28-10 20-7V47l-20 7zm28-10 20-7V69l-20 7zm28-10 20-7V39l-20 7zm28-10 20-7v47l-20 7zm28-10 20-7v-54l-20 7zm28-10 20-7v35l-20 7zm28-10 20-7v-19l-20 7zm28-10 20-7v43l-20 7zm28-10 20-7v-60l-20 7zm28-10 20-7v29l-20 7zm28-10 20-7v-10l-20 7zm28-10 20-7v48l-20 7zm28-10 20-7v-26l-20 7zm28-10 20-7v32l-20 7z"/>
+      <path d="m73 133 20-6v-20l-20 6zm29-9 20-6V93l-20 6zm29-9 20-6V76l-20 6zm29-9 20-6v-37l-20 6zm29-9 20-6V78l-20 6zm29-9 20-6V48l-20 6zm29-9 20-6V60l-20 6zm29-9 20-6V39l-20 6zm29-9 20-6v-27l-20 6zm29-9 20-6v36l-20 6zm29-9 20-6V43l-20 6zm29-9 20-6v-29l-20 6z" opacity=".8"/>
+    </g>
+    <path d="M0 120 320 30 650 120M0 120l330 90 320-90M330 210V120" fill="none" stroke="#6d648e" stroke-opacity=".65"/>
+  </g>
+  <text x="500" y="244" text-anchor="middle" fill="#aaa4c8" font-family="Segoe UI,Arial,sans-serif" font-size="12">Updated automatically by GitHub Actions</text>
+</svg>

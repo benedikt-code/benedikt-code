@@ -1,16 +1,25 @@
-## Hi there 👋
+# Benedikt
 
-<!--
-**benedikt-code/benedikt-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Replace the links below with your own profiles and contact details. -->
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="assets/header.svg" alt="Benedikt's GitHub profile" width="100%" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/benedikt-code">GitHub</a>
+</p>
+
+## Contributions
+
+<p align="center">
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/benedikt-code/benedikt-code/output/github-contribution-grid-snake.svg" alt="Contribution graph snake animation" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" alt="" width="100%" />
+</p>
