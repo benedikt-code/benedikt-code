@@ -1,24 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
-  <title id="title">Benedikt's GitHub profile</title>
-  <desc id="description">A dark blue gradient banner with the name Benedikt and a starry sky.</desc>
-  <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#101a3a"/>
-      <stop offset="1" stop-color="#273a70"/>
-    </linearGradient>
-    <radialGradient id="glow">
-      <stop stop-color="#8b7cff" stop-opacity=".32"/>
-      <stop offset="1" stop-color="#8b7cff" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect width="1200" height="300" rx="24" fill="url(#sky)"/>
-  <circle cx="930" cy="80" r="210" fill="url(#glow)"/>
-  <g fill="#fff" opacity=".76">
-    <circle cx="108" cy="66" r="2"/><circle cx="245" cy="212" r="1.5"/><circle cx="378" cy="55" r="1.5"/>
-    <circle cx="518" cy="238" r="2"/><circle cx="652" cy="87" r="1.5"/><circle cx="780" cy="194" r="1.5"/>
-    <circle cx="1004" cy="204" r="2"/><circle cx="1114" cy="121" r="1.5"/><circle cx="895" cy="40" r="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="90" viewBox="0 0 760 90" role="img" aria-labelledby="title">
+  <title id="title">Hey, I'm Benedikt~</title>
+  <style>
+    .heading { fill: #64748b; }
+    @media (prefers-color-scheme: dark) { .heading { fill: #cbd5e1; } }
+  </style>
+  <text class="heading" x="380" y="46" text-anchor="middle" dominant-baseline="middle" font-family="monospace" font-size="32" font-weight="bold">Hey, I'm Benedikt~</text>
+  <g shape-rendering="crispEdges">
+    <rect x="124" y="38" width="8" height="8" fill="#2aa198">
+      <animate attributeName="x" values="124;116;108;100;108;116;124" dur="2.4s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+    <rect x="104" y="50" width="5" height="5" fill="#7c83c5" opacity=".85">
+      <animate attributeName="x" values="104;96;88;80;88;96;104" dur="2.4s" begin="0.3s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+    <rect x="628" y="38" width="8" height="8" fill="#2aa198">
+      <animate attributeName="x" values="628;636;644;652;644;636;628" dur="2.4s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+    <rect x="651" y="50" width="5" height="5" fill="#7c83c5" opacity=".85">
+      <animate attributeName="x" values="651;659;667;675;667;659;651" dur="2.4s" begin="0.3s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
   </g>
-  <path d="M0 244 Q170 190 330 244 T660 244 T990 244 T1320 244 V300 H0Z" fill="#111a36" opacity=".48"/>
-  <text x="600" y="145" text-anchor="middle" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="2">Benedikt</text>
-  <text x="600" y="190" text-anchor="middle" fill="#c9d4ff" font-family="Segoe UI,Arial,sans-serif" font-size="20" letter-spacing="5">CODE · CREATE · LEARN</text>
 </svg>
